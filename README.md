@@ -1,6 +1,8 @@
-# D'WELL CRM 插件 0.8.91
+# D'WELL CRM 插件 0.8.92
 
-**[下载 0.8.91 客服版 ZIP](https://github.com/ddtoysworld-ops/dwell-crm-extension/raw/refs/heads/main/D-WELL-CRM-v0.8.91.zip)**
+**[下载 0.8.92 客服版 ZIP](https://github.com/ddtoysworld-ops/dwell-crm-extension/raw/refs/heads/main/D-WELL-CRM-v0.8.92.zip)**
+
+WhatsApp 和 Messenger 的 AI 回复现在会按顾客问题推荐讲解图、好评照片和视频，合计最多 5 项。讲解时优先显示相关讲解图，没有合适的素材就不推荐。点「预览视频」核对内容及语言，再点「放入对话框」，确认聊天对象后手动发送。英文 Agent 也可能推荐华语原声视频。
 
 新正式订单由后台自动处理会员进分，包含 COD。后台启用后即使使用旧插件也请停止手动进分，以免重复。
 
@@ -8,7 +10,7 @@
 
 1. 保存手头工作，下载并解压安装包。已有客服版的员工请将文件覆盖到原来的插件目录。负责自动扣回的指定电脑使用独立版本，请勿使用员工包覆盖。
 2. 进入 Chrome 的 `chrome://extensions`，点 D’WELL CRM 的「重新加载」。首次安装请开启开发者模式，选择「加载已解压的扩展程序」，再选择包含 `manifest.json` 的目录。只启用一份 CRM 插件。
-3. 确认版本为 0.8.91，按 Chrome 提示允许访问会员网站。使用自己的 CRM 账号登录并刷新 Messenger 和 WhatsApp。安装包不会自动更新。
+3. 确认版本为 0.8.92，按 Chrome 提示允许访问会员网站。使用自己的 CRM 账号登录并刷新 Messenger 和 WhatsApp。安装包不会自动更新。
 
 ## 会员操作
 
@@ -17,7 +19,9 @@
 - 订单已保存但积分待核对时，请保留订单号并交管理员核实，不要重复保存或手动补分。
 - 注册及代客兑换需登录 Store Front。整单取消或 COD 拒收后由指定电脑自动处理扣回。有权限的员工可在 CRM 右上角铃铛查看进度。部分退款不自动扣回。
 
-安装包 SHA-256 为 `BB423E12E526C40665778211AE76B31673F1A1A20D781A7EA98297527A3EC5A9`。
+安装包 SHA-256 为 `34C91A180251C7C718383AEBFFFECEC8765963E510C5535FDA7B8AC54569146D`。
+
+[上一版 0.8.91 客服版 ZIP](https://github.com/ddtoysworld-ops/dwell-crm-extension/raw/refs/heads/main/D-WELL-CRM-v0.8.91.zip)
 
 ## 旧版 0.8.80 说明
 
